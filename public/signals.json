@@ -1,35 +1,35 @@
 {
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "signals": [
     {
       "type": "capitulation-cluster",
       "emoji": "🧊",
       "title": "-90% below trend AND fear at 12",
-      "detail": "Deep in the Fire Sale band (-90% vs the power-law fair value $2.882) with Fear & Greed at 12. Valuation and sentiment bottoming together.",
+      "detail": "Deep in the Fire Sale band (-90% vs the power-law fair value $2.891) with Fear & Greed at 12. Valuation and sentiment bottoming together.",
       "framing": "Where value and fear overlap — historically the account's best-resonating zone.",
       "note": "Honest \"cheap + fearful\", never \"guaranteed bounce\".",
       "card": "riskcolor",
-      "score": 1.9603810754761
+      "score": 1.9681850616378345
     },
     {
       "type": "underwater-holding",
       "emoji": "💎",
-      "title": "Holders ~39% underwater — and still not selling",
-      "detail": "MVRV 0.61: price is 39% below the crowd's avg on-chain cost basis ($0.472). Yet 56% of supply is in the longest-held tier — the float isn't moving. MVRV has slipped 0.74→0.61 over ~30d.",
+      "title": "Holders ~41% underwater — and still not selling",
+      "detail": "MVRV 0.59: price is 41% below the crowd's avg on-chain cost basis ($0.472). Yet 56% of supply is in the longest-held tier — the float isn't moving. MVRV has slipped 0.76→0.59 over ~30d.",
       "framing": "Maximum financial pain, minimal capitulation — conviction being tested and, so far, holding.",
       "note": "Describe the divergence, NOT a bottom call. \"Not selling\", not \"buy\".",
       "card": "breakeven",
-      "score": 1.8818927506957508
+      "score": 1.9183322446723254
     },
     {
       "type": "nupl",
       "emoji": "🩸",
-      "title": "NUPL -0.64 — capitulation",
-      "detail": "Net unrealised profit/loss is -0.64 (from MVRV 0.61) — the market sits in the capitulation zone.",
+      "title": "NUPL -0.7 — capitulation",
+      "detail": "Net unrealised profit/loss is -0.7 (from MVRV 0.59) — the market sits in the capitulation zone.",
       "framing": "Aggregate holder profitability. Below zero = the crowd is underwater, historically an accumulation zone.",
       "note": "A position read, not a signal.",
       "card": "nupl",
-      "score": 1.7603680338669883
+      "score": 1.8
     }
   ]
 }
