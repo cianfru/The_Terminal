@@ -1,31 +1,31 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "signals": [
-    {
-      "type": "capitulation-cluster",
-      "emoji": "🧊",
-      "title": "-91% below trend AND fear at 6",
-      "detail": "Deep in the Fire Sale band (-91% vs the power-law fair value $2.909) with Fear & Greed at 6. Valuation and sentiment bottoming together.",
-      "framing": "Where value and fear overlap — historically the account's best-resonating zone.",
-      "note": "Honest \"cheap + fearful\", never \"guaranteed bounce\".",
-      "card": "riskcolor",
-      "score": 2.0960650332699284
-    },
     {
       "type": "underwater-holding",
       "emoji": "💎",
-      "title": "Holders ~43% underwater — and still not selling",
-      "detail": "MVRV 0.57: price is 43% below the crowd's avg on-chain cost basis ($0.472). Yet 56% of supply is in the longest-held tier — the float isn't moving. MVRV has slipped 0.77→0.57 over ~30d.",
+      "title": "Holders ~51% underwater — and still not selling",
+      "detail": "MVRV 0.49: price is 51% below the crowd's avg on-chain cost basis ($0.471). Yet 56% of supply is in the longest-held tier — the float isn't moving. MVRV has slipped 0.79→0.49 over ~30d.",
       "framing": "Maximum financial pain, minimal capitulation — conviction being tested and, so far, holding.",
       "note": "Describe the divergence, NOT a bottom call. \"Not selling\", not \"buy\".",
       "card": "breakeven",
-      "score": 1.951568358102115
+      "score": 2.0803479575187005
+    },
+    {
+      "type": "capitulation-cluster",
+      "emoji": "🧊",
+      "title": "-92% below trend AND fear at 9",
+      "detail": "Deep in the Fire Sale band (-92% vs the power-law fair value $2.918) with Fear & Greed at 9. Valuation and sentiment bottoming together.",
+      "framing": "Where value and fear overlap — historically the account's best-resonating zone.",
+      "note": "Honest \"cheap + fearful\", never \"guaranteed bounce\".",
+      "card": "riskcolor",
+      "score": 2.062806646002952
     },
     {
       "type": "nupl",
       "emoji": "🩸",
-      "title": "NUPL -0.76 — capitulation",
-      "detail": "Net unrealised profit/loss is -0.76 (from MVRV 0.57) — the market sits in the capitulation zone.",
+      "title": "NUPL -1.06 — capitulation",
+      "detail": "Net unrealised profit/loss is -1.06 (from MVRV 0.49) — the market sits in the capitulation zone.",
       "framing": "Aggregate holder profitability. Below zero = the crowd is underwater, historically an accumulation zone.",
       "note": "A position read, not a signal.",
       "card": "nupl",
