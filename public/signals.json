@@ -1,25 +1,25 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "signals": [
     {
       "type": "capitulation-cluster",
       "emoji": "🧊",
       "title": "-91% below trend AND fear at 5",
-      "detail": "Deep in the Fire Sale band (-91% vs the power-law fair value $2.955) with Fear & Greed at 5. Valuation and sentiment bottoming together.",
+      "detail": "Deep in the Fire Sale band (-91% vs the power-law fair value $2.964) with Fear & Greed at 5. Valuation and sentiment bottoming together.",
       "framing": "Where value and fear overlap — historically the account's best-resonating zone.",
       "note": "Honest \"cheap + fearful\", never \"guaranteed bounce\".",
       "card": "riskcolor",
-      "score": 2.127490797426883
+      "score": 2.1281138946447378
     },
     {
       "type": "underwater-holding",
       "emoji": "💎",
       "title": "Holders ~46% underwater — and still not selling",
-      "detail": "MVRV 0.54: price is 46% below the crowd's avg on-chain cost basis ($0.47). Yet 56% of supply is in the longest-held tier — the float isn't moving. MVRV has slipped 0.71→0.54 over ~30d.",
+      "detail": "MVRV 0.54: price is 46% below the crowd's avg on-chain cost basis ($0.469). Yet 56% of supply is in the longest-held tier — the float isn't moving. MVRV has slipped 0.76→0.54 over ~30d.",
       "framing": "Maximum financial pain, minimal capitulation — conviction being tested and, so far, holding.",
       "note": "Describe the divergence, NOT a bottom call. \"Not selling\", not \"buy\".",
       "card": "breakeven",
-      "score": 1.9909688928031142
+      "score": 1.9897690922440927
     },
     {
       "type": "nupl",

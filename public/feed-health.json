@@ -1,24 +1,24 @@
 {
- "checked": "2026-12-09",
- "ok": 41,
+ "checked": "2026-12-10",
+ "ok": 38,
  "warn": 0,
- "fail": 6,
+ "fail": 9,
  "untracked": [],
  "priceGaps": [
   {
    "label": "onchain.json spot",
-   "date": "2026-12-08",
-   "value": 0.260124,
-   "live": 0.260124,
+   "date": "2026-12-09",
+   "value": 0.254855,
+   "live": 0.254855,
    "gapPct": 0,
    "stale": false
   },
   {
    "label": "city-history.json price",
-   "date": "2026-12-08",
-   "value": 0.258568,
-   "live": 0.260124,
-   "gapPct": 0.6,
+   "date": "2026-12-09",
+   "value": 0.254905,
+   "live": 0.254855,
+   "gapPct": 0,
    "stale": false
   }
  ],
@@ -30,7 +30,7 @@
    "status": "fail",
    "age": 0,
    "cadence": 2,
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "notes": [
     "upnl: stopped arriving",
     "rpnl: stopped arriving"
@@ -43,7 +43,7 @@
    "status": "ok",
    "age": 0,
    "cadence": 2,
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "notes": []
   },
   {
@@ -53,7 +53,7 @@
    "status": "ok",
    "age": 0,
    "cadence": 2,
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "notes": []
   },
   {
@@ -63,7 +63,7 @@
    "status": "ok",
    "age": 0,
    "cadence": 2,
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "notes": []
   },
   {
@@ -73,7 +73,7 @@
    "status": "ok",
    "age": 0,
    "cadence": 2,
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "notes": []
   },
   {
@@ -83,7 +83,7 @@
    "status": "ok",
    "age": 1,
    "cadence": 2,
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "notes": []
   },
   {
@@ -93,7 +93,7 @@
    "status": "ok",
    "age": 1,
    "cadence": 3,
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "notes": []
   },
   {
@@ -103,7 +103,7 @@
    "status": "ok",
    "age": 1,
    "cadence": 9,
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "notes": []
   },
   {
@@ -113,7 +113,7 @@
    "status": "ok",
    "age": 1,
    "cadence": 9,
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "notes": []
   },
   {
@@ -123,7 +123,7 @@
    "status": "fail",
    "age": 1,
    "cadence": 9,
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "notes": [
     "no rows"
    ]
@@ -135,7 +135,7 @@
    "status": "ok",
    "age": 1,
    "cadence": 9,
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "notes": []
   },
   {
@@ -145,7 +145,7 @@
    "status": "fail",
    "age": 1,
    "cadence": 2,
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "notes": [
     "no rows"
    ]
@@ -157,7 +157,7 @@
    "status": "ok",
    "age": 1,
    "cadence": 9,
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "notes": []
   },
   {
@@ -167,7 +167,7 @@
    "status": "ok",
    "age": 1,
    "cadence": 9,
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "notes": []
   },
   {
@@ -177,7 +177,7 @@
    "status": "ok",
    "age": 1,
    "cadence": 3,
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "notes": []
   },
   {
@@ -187,7 +187,7 @@
    "status": "ok",
    "age": 0,
    "cadence": 2,
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "notes": []
   },
   {
@@ -197,7 +197,7 @@
    "status": "ok",
    "age": 1,
    "cadence": 3,
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "notes": []
   },
   {
@@ -205,7 +205,7 @@
    "by": "btc-mvrv.yml",
    "what": "Bitcoin's MVRV, for the comparison chart",
    "status": "ok",
-   "age": 8,
+   "age": 9,
    "cadence": 40,
    "date": "2026-12-01",
    "notes": []
@@ -217,7 +217,7 @@
    "status": "ok",
    "age": 0,
    "cadence": 2,
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "notes": []
   },
   {
@@ -227,7 +227,7 @@
    "status": "ok",
    "age": 0,
    "cadence": 2,
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "notes": []
   },
   {
@@ -235,7 +235,7 @@
    "by": "aeon.yml",
    "what": "AEON ownership, holder age, concentration",
    "status": "ok",
-   "age": 1,
+   "age": 2,
    "cadence": 3,
    "date": "2026-12-08",
    "notes": []
@@ -245,11 +245,11 @@
    "by": "onchain-dune.yml",
    "what": "what active wallets DO: router, accumulator, drainer",
    "status": "fail",
-   "age": 80,
+   "age": 81,
    "cadence": 3,
    "date": "2026-09-20",
    "notes": [
-    "80d old, cadence allows 3d"
+    "81d old, cadence allows 3d"
    ]
   },
   {
@@ -257,7 +257,7 @@
    "by": "aeon-ledger.yml (dispatch)",
    "what": "AEON Ledger: every AEON owner's SPX record, held vs sold",
    "status": "ok",
-   "age": 3,
+   "age": 4,
    "cadence": 35,
    "date": "2026-12-06",
    "notes": []
@@ -267,7 +267,7 @@
    "by": "aeon-ledger.yml (dispatch)",
    "what": "AEON Ledger: each owner's SPX trades (for the per-owner chart)",
    "status": "ok",
-   "age": 3,
+   "age": 4,
    "cadence": 35,
    "date": "2026-12-06",
    "notes": []
@@ -277,11 +277,11 @@
    "by": "aeon.yml",
    "what": "AEON owner clusters, holding vs selling",
    "status": "fail",
-   "age": 80,
+   "age": 81,
    "cadence": 3,
    "date": "2026-09-20",
    "notes": [
-    "80d old, cadence allows 3d"
+    "81d old, cadence allows 3d"
    ]
   },
   {
@@ -291,18 +291,20 @@
    "status": "ok",
    "age": 0,
    "cadence": 3,
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "notes": []
   },
   {
    "file": "aeon-sales.json",
    "by": "aeon.yml",
    "what": "AEON marketplace trades",
-   "status": "ok",
-   "age": 3,
+   "status": "fail",
+   "age": 4,
    "cadence": 3,
    "date": "2026-12-06",
-   "notes": []
+   "notes": [
+    "4d old, cadence allows 3d"
+   ]
   },
   {
    "file": "aeon-timeline.json",
@@ -311,7 +313,7 @@
    "status": "ok",
    "age": 0,
    "cadence": 3,
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "notes": []
   },
   {
@@ -321,7 +323,7 @@
    "status": "ok",
    "age": 1,
    "cadence": 3,
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "notes": []
   },
   {
@@ -331,7 +333,7 @@
    "status": "ok",
    "age": 1,
    "cadence": 3,
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "notes": []
   },
   {
@@ -341,7 +343,7 @@
    "status": "ok",
    "age": 1,
    "cadence": 3,
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "notes": []
   },
   {
@@ -351,7 +353,7 @@
    "status": "ok",
    "age": 1,
    "cadence": 3,
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "notes": []
   },
   {
@@ -361,7 +363,7 @@
    "status": "ok",
    "age": 1,
    "cadence": 3,
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "notes": []
   },
   {
@@ -371,7 +373,7 @@
    "status": "ok",
    "age": 1,
    "cadence": 3,
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "notes": []
   },
   {
@@ -381,7 +383,7 @@
    "status": "ok",
    "age": 1,
    "cadence": 3,
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "notes": []
   },
   {
@@ -391,7 +393,7 @@
    "status": "ok",
    "age": 1,
    "cadence": 3,
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "notes": []
   },
   {
@@ -401,7 +403,7 @@
    "status": "ok",
    "age": 1,
    "cadence": 3,
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "notes": []
   },
   {
@@ -411,7 +413,7 @@
    "status": "ok",
    "age": 1,
    "cadence": 3,
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "notes": []
   },
   {
@@ -421,7 +423,7 @@
    "status": "ok",
    "age": 1,
    "cadence": 3,
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "notes": []
   },
   {
@@ -431,7 +433,7 @@
    "status": "ok",
    "age": 1,
    "cadence": 3,
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "notes": []
   },
   {
@@ -441,18 +443,20 @@
    "status": "ok",
    "age": 1,
    "cadence": 3,
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "notes": []
   },
   {
    "file": "aeon-traders.json",
    "by": "aeon.yml",
    "what": "AEON per-wallet realized P&L",
-   "status": "ok",
-   "age": 3,
+   "status": "fail",
+   "age": 4,
    "cadence": 3,
    "date": "2026-12-06",
-   "notes": []
+   "notes": [
+    "4d old, cadence allows 3d"
+   ]
   },
   {
    "file": "aeon-listings.json",
@@ -461,7 +465,7 @@
    "status": "ok",
    "age": 0,
    "cadence": 3,
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "notes": []
   },
   {
@@ -469,7 +473,7 @@
    "by": "aeon.yml (once)",
    "what": "AEON trait rarity (static once built)",
    "status": "ok",
-   "age": 138,
+   "age": 139,
    "cadence": 400,
    "date": "2026-07-24",
    "notes": []
@@ -478,11 +482,13 @@
    "file": "aeon-dune-status.json",
    "by": "aeon.yml",
    "what": "AEON sales heartbeat (newest sales DATA date — decoded from the chain; Dune optional)",
-   "status": "ok",
-   "age": 3,
+   "status": "fail",
+   "age": 4,
    "cadence": 3,
    "date": "2026-12-06",
-   "notes": []
+   "notes": [
+    "4d old, cadence allows 3d"
+   ]
   },
   {
    "file": "ens.json",
@@ -491,7 +497,7 @@
    "status": "ok",
    "age": 0,
    "cadence": 9,
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "notes": []
   },
   {
@@ -499,11 +505,11 @@
    "by": "onchain-dune.yml (step)",
    "what": "whale-cohort move candidates",
    "status": "fail",
-   "age": 136,
+   "age": 137,
    "cadence": 9,
    "date": "2026-07-26",
    "notes": [
-    "136d old, cadence allows 9d",
+    "137d old, cadence allows 9d",
     "signals: empty (allowed, but worth knowing)"
    ]
   }
