@@ -1,35 +1,36 @@
 {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "signals": [
+    {
+      "type": "diamond-jump",
+      "severity": 3,
+      "emoji": "💎",
+      "title": "Diamond share down -0.8pp → 41.3%",
+      "detail": "388,220,210 SPX now in the longest-held tier.",
+      "framing": "Diamond share moved -0.8pp — a conviction/holding read. Glance at the tier deltas so you word it right (aged-in vs genuinely new long-term supply).",
+      "note": "Compare diamond vs gold delta so the wording is accurate (aged-in vs new long-term supply).",
+      "card": "diamondtrend",
+      "score": 3
+    },
     {
       "type": "capitulation-cluster",
       "emoji": "🧊",
       "title": "-92% below trend AND fear at 7",
-      "detail": "Deep in the Fire Sale band (-92% vs the power-law fair value $2.982) with Fear & Greed at 7. Valuation and sentiment bottoming together.",
+      "detail": "Deep in the Fire Sale band (-92% vs the power-law fair value $2.992) with Fear & Greed at 7. Valuation and sentiment bottoming together.",
       "framing": "Where value and fear overlap — historically the account's best-resonating zone.",
       "note": "Honest \"cheap + fearful\", never \"guaranteed bounce\".",
       "card": "riskcolor",
-      "score": 2.1013545526505126
+      "score": 2.100525500245659
     },
     {
       "type": "underwater-holding",
       "emoji": "💎",
-      "title": "Holders ~50% underwater — and still not selling",
-      "detail": "MVRV 0.5: price is 50% below the crowd's avg on-chain cost basis ($0.469). Yet 56% of supply is in the longest-held tier — the float isn't moving. MVRV has slipped 0.74→0.5 over ~30d.",
+      "title": "Holders ~47% underwater — and still not selling",
+      "detail": "MVRV 0.53: price is 47% below the crowd's avg on-chain cost basis ($0.451). Yet 55% of supply is in the longest-held tier — the float isn't moving. MVRV has slipped 0.71→0.53 over ~30d.",
       "framing": "Maximum financial pain, minimal capitulation — conviction being tested and, so far, holding.",
       "note": "Describe the divergence, NOT a bottom call. \"Not selling\", not \"buy\".",
       "card": "breakeven",
-      "score": 2.0523955065029793
-    },
-    {
-      "type": "nupl",
-      "emoji": "🩸",
-      "title": "NUPL -0.98 — capitulation",
-      "detail": "Net unrealised profit/loss is -0.98 (from MVRV 0.5) — the market sits in the capitulation zone.",
-      "framing": "Aggregate holder profitability. Below zero = the crowd is underwater, historically an accumulation zone.",
-      "note": "A position read, not a signal.",
-      "card": "nupl",
-      "score": 1.8
+      "score": 2.0043135380195305
     }
   ]
 }
