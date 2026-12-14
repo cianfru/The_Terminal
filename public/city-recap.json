@@ -1,319 +1,306 @@
 {
   "v": 1,
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "asset": "SPX",
   "week0": "2023-08-14",
-  "n": 174,
+  "n": 175,
   "weekly": {
-    "fromWeek": 172,
-    "toWeek": 173,
-    "toDate": "2026-12-07",
-    "residents": 4825,
-    "residentsThen": 4835,
-    "residentsDelta": -10,
-    "heldNow": 531677825,
-    "heldThen": 532531471,
-    "heldDelta": -853646,
-    "newResidents": 40,
-    "departed": 50,
-    "upgraded": 11,
-    "downgraded": 3,
+    "fromWeek": 173,
+    "toWeek": 174,
+    "toDate": "2026-12-14",
+    "residents": 4862,
+    "residentsThen": 4825,
+    "residentsDelta": 37,
+    "heldNow": 534758664,
+    "heldThen": 531529813,
+    "heldDelta": 3228851,
+    "newResidents": 51,
+    "departed": 14,
+    "upgraded": 4,
+    "downgraded": 0,
     "familyMix": {
+      "masonry": 3020,
+      "concrete": 1773,
+      "glass": 69
+    },
+    "familyMixThen": {
       "masonry": 3007,
       "concrete": 1749,
       "glass": 69
     },
-    "familyMixThen": {
-      "masonry": 3024,
-      "concrete": 1741,
-      "glass": 70
-    },
     "hero": {
-      "a": "0x322f7b5772838018807498c384e94eee843ca0cf",
-      "short": "0x322f…a0cf",
-      "bal": 38638,
-      "days": 175,
-      "rank": 1425,
+      "a": "0x4763e2244eddb34e6272d0aeb7b40798cc5ba9c9",
+      "short": "0x4763…a9c9",
+      "bal": 20216,
+      "days": 616,
+      "rank": 1839,
       "family": "concrete",
-      "height": 4,
+      "height": 3.5,
       "fromFamily": "masonry",
-      "gained": 18641,
+      "gained": 0,
       "agedDays": 7,
-      "climbedRanks": 886
+      "climbedRanks": -17
     },
     "topArrivals": [
       {
-        "a": "0xf89d7b9c864f589bbf53a82105107622b35eaa40",
-        "short": "0xf89d…aa40",
-        "bal": 1431045,
-        "days": 315,
-        "rank": 77,
-        "family": "concrete",
-        "height": 10.8
-      },
-      {
-        "a": "0xf0bd0279f586f034ed75497c7e1ce20690e709dc",
-        "short": "0xf0bd…09dc",
-        "bal": 360792,
+        "a": "0x0b16ac7189986344acde47d225bc9172ff53b15b",
+        "short": "0x0b16…b15b",
+        "bal": 800000,
         "days": 91,
-        "rank": 265,
+        "rank": 140,
         "family": "concrete",
-        "height": 7.4
+        "height": 8.9
       },
       {
-        "a": "0x5ed639eb11d3936828bc2f615cbc46102225ac6b",
-        "short": "0x5ed6…ac6b",
-        "bal": 188193,
+        "a": "0x5d87666c346d99566d4238e14b89b1f344323ccb",
+        "short": "0x5d87…3ccb",
+        "bal": 314768,
         "days": 91,
-        "rank": 432,
+        "rank": 293,
         "family": "concrete",
-        "height": 6.2
+        "height": 7.1
       },
       {
-        "a": "0x93c50b62636b06bd46240afb01b1d64764ca2c04",
-        "short": "0x93c5…2c04",
-        "bal": 111111,
+        "a": "0x5f8939edcb4413227fa9f8e1337befdb42270fce",
+        "short": "0x5f89…0fce",
+        "bal": 272626,
         "days": 91,
-        "rank": 662,
+        "rank": 325,
         "family": "concrete",
-        "height": 5.4
+        "height": 6.9
       },
       {
-        "a": "0x308672703961164e64332ba1ce19b85827502b4d",
-        "short": "0x3086…2b4d",
-        "bal": 80005,
-        "days": 266,
-        "rank": 776,
+        "a": "0x8e4f23d4364eb3de78624fbca1de783498da6beb",
+        "short": "0x8e4f…6beb",
+        "bal": 238369,
+        "days": 91,
+        "rank": 363,
         "family": "concrete",
-        "height": 5.1
+        "height": 6.6
+      },
+      {
+        "a": "0x745d69ed4fcdbbf5fb3f17bdf71d78b8046ca594",
+        "short": "0x745d…a594",
+        "bal": 204946,
+        "days": 91,
+        "rank": 415,
+        "family": "concrete",
+        "height": 6.4
       }
     ],
     "topUpgrades": [
       {
-        "a": "0x322f7b5772838018807498c384e94eee843ca0cf",
-        "short": "0x322f…a0cf",
-        "bal": 38638,
-        "days": 175,
-        "rank": 1425,
-        "family": "concrete",
-        "height": 4,
-        "fromFamily": "masonry",
-        "gained": 18641,
-        "agedDays": 7,
-        "climbedRanks": 886
-      },
-      {
-        "a": "0x89f0b2625fcdf4fb38dd827959dedaad38b77d0d",
-        "short": "0x89f0…7d0d",
-        "bal": 38154,
-        "days": 126,
-        "rank": 1487,
-        "family": "concrete",
-        "height": 3.9,
-        "fromFamily": "masonry",
-        "gained": 13952,
-        "agedDays": 7,
-        "climbedRanks": 579
-      },
-      {
-        "a": "0x343c80183e14183024d3a2c822612b78c94ed2d9",
-        "short": "0x343c…d2d9",
-        "bal": 28891,
-        "days": 147,
-        "rank": 1805,
+        "a": "0x4763e2244eddb34e6272d0aeb7b40798cc5ba9c9",
+        "short": "0x4763…a9c9",
+        "bal": 20216,
+        "days": 616,
+        "rank": 1839,
         "family": "concrete",
         "height": 3.5,
         "fromFamily": "masonry",
         "gained": 0,
         "agedDays": 7,
-        "climbedRanks": 7
+        "climbedRanks": -17
       },
       {
-        "a": "0xa658261d882ea3cd111a90e5b2fa219d51ebdbe4",
-        "short": "0xa658…dbe4",
-        "bal": 20142,
-        "days": 630,
-        "rank": 1811,
+        "a": "0xe26492f47098e6037e5caa96a8a6038800c5333d",
+        "short": "0xe264…333d",
+        "bal": 18671,
+        "days": 749,
+        "rank": 1840,
         "family": "concrete",
         "height": 3.5,
         "fromFamily": "masonry",
         "gained": 0,
         "agedDays": 7,
-        "climbedRanks": 3
+        "climbedRanks": -19
       },
       {
-        "a": "0x17028f348a05f9b284dc5ada49d1a5a59ddc2458",
-        "short": "0x1702…2458",
-        "bal": 20134,
-        "days": 630,
-        "rank": 1812,
+        "a": "0x19c4eb35830f7f86267207a414aa9324becfd6df",
+        "short": "0x19c4…d6df",
+        "bal": 18158,
+        "days": 798,
+        "rank": 1841,
         "family": "concrete",
         "height": 3.5,
         "fromFamily": "masonry",
         "gained": 0,
         "agedDays": 7,
-        "climbedRanks": 3
+        "climbedRanks": -21
+      },
+      {
+        "a": "0x1b6a625b29c334b50ea039a292a82d6cea0f0f7d",
+        "short": "0x1b6a…0f7d",
+        "bal": 16255,
+        "days": 1008,
+        "rank": 1842,
+        "family": "concrete",
+        "height": 3.5,
+        "fromFamily": "masonry",
+        "gained": 0,
+        "agedDays": 7,
+        "climbedRanks": -23
       }
     ],
     "topAccumulators": [
       {
-        "a": "0xaa10db8804d076601999c7cd769e02e44a99d5b2",
-        "short": "0xaa10…d5b2",
-        "bal": 830478,
-        "days": 168,
-        "rank": 125,
+        "a": "0x0c8db762be3195b759aa6145504bdec0aa93d4a2",
+        "short": "0x0c8d…d4a2",
+        "bal": 100000,
+        "days": 133,
+        "rank": 717,
         "family": "concrete",
-        "height": 9.2,
-        "gained": 300000
+        "height": 5.3,
+        "gained": 51951
       },
       {
-        "a": "0x53fdb9ee18537e9935edb52ac5cc0728bef94488",
-        "short": "0x53fd…4488",
-        "bal": 409447,
-        "days": 525,
-        "rank": 194,
+        "a": "0xf974825c2b86eb30420c65a11c0268b9a20578a7",
+        "short": "0xf974…78a7",
+        "bal": 163067,
+        "days": 504,
+        "rank": 387,
         "family": "concrete",
-        "height": 8.3,
-        "gained": 217730
+        "height": 6.5,
+        "gained": 22766
       },
       {
-        "a": "0x34019b9a5af7fb2fe22fdfaecea12888434ef6be",
-        "short": "0x3401…f6be",
-        "bal": 103779,
-        "days": 749,
-        "rank": 481,
+        "a": "0x2cff890f0378a11913b6129b2e97417a2c302680",
+        "short": "0x2cff…2680",
+        "bal": 88700,
+        "days": 399,
+        "rank": 663,
         "family": "concrete",
-        "height": 6,
-        "gained": 50773
+        "height": 5.4,
+        "gained": 8740
       },
       {
-        "a": "0x120200bc38df4cbd1667644848aa74cf896dbd37",
-        "short": "0x1202…bd37",
-        "bal": 113536,
-        "days": 231,
-        "rank": 594,
+        "a": "0xe95b0243a5c5e6fa4b8f34cb525a64e6a1b9aec9",
+        "short": "0xe95b…aec9",
+        "bal": 52007,
+        "days": 560,
+        "rank": 941,
         "family": "concrete",
-        "height": 5.6,
-        "gained": 42790
+        "height": 4.8,
+        "gained": 4306
       },
       {
-        "a": "0x59ee04cdd1810af831726e0b137e056af8ef939a",
-        "short": "0x59ee…939a",
-        "bal": 557802,
-        "days": 161,
-        "rank": 187,
+        "a": "0x8c933d083453933ab2fc5a82fb3da877ca15a291",
+        "short": "0x8c93…a291",
+        "bal": 264062,
+        "days": 721,
+        "rank": 237,
         "family": "concrete",
-        "height": 8.3,
-        "gained": 36802
+        "height": 7.6,
+        "gained": 2650
       }
     ],
     "topClimbers": [
       {
-        "a": "0x37c3ea62defffee32d23ca8be198e3d6ce02433d",
-        "short": "0x37c3…433d",
-        "bal": 19905,
-        "days": 483,
-        "rank": 1953,
-        "family": "masonry",
-        "height": 3.4,
-        "gained": 13803
-      },
-      {
-        "a": "0xd4b9192b787f3a3d30f03eb2f84016d5df846060",
-        "short": "0xd4b9…6060",
-        "bal": 17304,
-        "days": 154,
-        "rank": 2600,
-        "family": "masonry",
-        "height": 2.8,
-        "gained": 8212
-      },
-      {
-        "a": "0x4c3a319f0110dd61cf0717b2452c4dc1e868eb34",
-        "short": "0x4c3a…eb34",
-        "bal": 14820,
-        "days": 294,
-        "rank": 2664,
-        "family": "masonry",
-        "height": 2.8,
-        "gained": 6900
-      },
-      {
-        "a": "0x322f7b5772838018807498c384e94eee843ca0cf",
-        "short": "0x322f…a0cf",
-        "bal": 38638,
-        "days": 175,
-        "rank": 1425,
+        "a": "0x0c8db762be3195b759aa6145504bdec0aa93d4a2",
+        "short": "0x0c8d…d4a2",
+        "bal": 100000,
+        "days": 133,
+        "rank": 717,
         "family": "concrete",
-        "height": 4,
-        "gained": 18641
+        "height": 5.3,
+        "gained": 51951
       },
       {
-        "a": "0x87dd6d14e828335c46adc8192958c9a3e33ac84c",
-        "short": "0x87dd…c84c",
-        "bal": 20709,
-        "days": 413,
-        "rank": 1968,
+        "a": "0x3fb53766072d62db92ed857bbc560a1f63f1101a",
+        "short": "0x3fb5…101a",
+        "bal": 8391,
+        "days": 735,
+        "rank": 3303,
         "family": "masonry",
-        "height": 3.4,
-        "gained": 6460
+        "height": 2.4,
+        "gained": 390
+      },
+      {
+        "a": "0x6e55b2bc697df3c0f8ee4321a87331d610a43fa3",
+        "short": "0x6e55…3fa3",
+        "bal": 6473,
+        "days": 714,
+        "rank": 3947,
+        "family": "masonry",
+        "height": 2.1,
+        "gained": 274
+      },
+      {
+        "a": "0xb2ccb58e34ef7a4fff0870d8eac3e19b11e1231b",
+        "short": "0xb2cc…231b",
+        "bal": 14809,
+        "days": 203,
+        "rank": 2864,
+        "family": "masonry",
+        "height": 2.7,
+        "gained": 620
+      },
+      {
+        "a": "0xe95b0243a5c5e6fa4b8f34cb525a64e6a1b9aec9",
+        "short": "0xe95b…aec9",
+        "bal": 52007,
+        "days": 560,
+        "rank": 941,
+        "family": "concrete",
+        "height": 4.8,
+        "gained": 4306
       }
     ],
-    "yearHeldMilestones": 24,
-    "tweet": "🏙 This week in SPX City\n\n40 moved in, 50 moved out — 11 buildings rose a tier as holders grew and aged in.\n\nA rank #1425 holder's tower went from brick low-rise to concrete mid-rise. -854k SPX now stands across 4,825 residents.\n\nEvery building is a real wallet — reproducible on-chain."
+    "yearHeldMilestones": 29,
+    "tweet": "🏙 This week in SPX City\n\n51 moved in, 14 moved out — 4 buildings rose a tier as holders grew and aged in.\n\nA rank #1839 holder's tower went from brick low-rise to concrete mid-rise. +3.23M SPX now stands across 4,862 residents.\n\nEvery building is a real wallet — reproducible on-chain."
   },
   "monthly": {
-    "fromWeek": 169,
-    "toWeek": 173,
-    "toDate": "2026-12-07",
-    "residents": 4825,
-    "residentsThen": 4790,
-    "residentsDelta": 35,
-    "heldNow": 531677825,
-    "heldThen": 529433205,
-    "heldDelta": 2244620,
+    "fromWeek": 170,
+    "toWeek": 174,
+    "toDate": "2026-12-14",
+    "residents": 4862,
+    "residentsThen": 4797,
+    "residentsDelta": 65,
+    "heldNow": 534758664,
+    "heldThen": 527083588,
+    "heldDelta": 7675076,
     "newResidents": 202,
-    "departed": 167,
-    "upgraded": 63,
-    "downgraded": 13,
+    "departed": 137,
+    "upgraded": 60,
+    "downgraded": 10,
     "familyMix": {
-      "masonry": 3007,
-      "concrete": 1749,
+      "masonry": 3020,
+      "concrete": 1773,
       "glass": 69
     },
     "familyMixThen": {
-      "masonry": 3010,
-      "concrete": 1711,
-      "glass": 69
+      "masonry": 3028,
+      "concrete": 1699,
+      "glass": 70
     },
     "hero": {
-      "a": "0x38d9bb2bf86f64556ef1e47e03ae19c254107cad",
-      "short": "0x38d9…7cad",
-      "bal": 1151557,
-      "days": 819,
-      "rank": 67,
-      "family": "glass",
-      "height": 11,
-      "fromFamily": "concrete",
-      "gained": 93750,
+      "a": "0x79f8c8c73d508d258ae6af206547c67b91e898ee",
+      "short": "0x79f8…98ee",
+      "bal": 253256,
+      "days": 210,
+      "rank": 317,
+      "family": "concrete",
+      "height": 6.9,
+      "fromFamily": "masonry",
+      "gained": 227447,
       "agedDays": 28,
-      "climbedRanks": 7
+      "climbedRanks": 1573
     },
     "topArrivals": [
       {
         "a": "0x40ca745844f0059b470bdbc7f9c761a4e13960d2",
         "short": "0x40ca…60d2",
         "bal": 2000030,
-        "days": 105,
-        "rank": 63,
+        "days": 112,
+        "rank": 62,
         "family": "glass",
         "height": 11.2
       },
       {
         "a": "0x8ba899e324de013565414de68115c97b03a488f9",
         "short": "0x8ba8…88f9",
-        "bal": 1770453,
-        "days": 105,
+        "bal": 1769746,
+        "days": 112,
         "rank": 73,
         "family": "concrete",
         "height": 10.9
@@ -322,147 +309,147 @@
         "a": "0xf89d7b9c864f589bbf53a82105107622b35eaa40",
         "short": "0xf89d…aa40",
         "bal": 1431045,
-        "days": 315,
+        "days": 322,
         "rank": 77,
         "family": "concrete",
         "height": 10.8
       },
       {
+        "a": "0x0b16ac7189986344acde47d225bc9172ff53b15b",
+        "short": "0x0b16…b15b",
+        "bal": 800000,
+        "days": 91,
+        "rank": 140,
+        "family": "concrete",
+        "height": 8.9
+      },
+      {
         "a": "0xbfec67fad9136e0e2eb1325cf1c30a1af1c8de20",
         "short": "0xbfec…de20",
         "bal": 601000,
-        "days": 105,
+        "days": 112,
         "rank": 179,
         "family": "concrete",
         "height": 8.4
-      },
-      {
-        "a": "0xddce13743aea744233e82c9bf64f5d2870d163fb",
-        "short": "0xddce…63fb",
-        "bal": 587450,
-        "days": 105,
-        "rank": 186,
-        "family": "concrete",
-        "height": 8.3
       }
     ],
     "topUpgrades": [
       {
-        "a": "0x38d9bb2bf86f64556ef1e47e03ae19c254107cad",
-        "short": "0x38d9…7cad",
-        "bal": 1151557,
-        "days": 819,
-        "rank": 67,
-        "family": "glass",
-        "height": 11,
-        "fromFamily": "concrete",
-        "gained": 93750,
-        "agedDays": 28,
-        "climbedRanks": 7
-      },
-      {
-        "a": "0xbd3f0a16bcf3730e09838ad5a320c0cddf53985f",
-        "short": "0xbd3f…985f",
-        "bal": 1305855,
-        "days": 595,
-        "rank": 69,
-        "family": "glass",
-        "height": 11,
-        "fromFamily": "concrete",
-        "gained": 0,
-        "agedDays": 28,
-        "climbedRanks": 1
-      },
-      {
         "a": "0x79f8c8c73d508d258ae6af206547c67b91e898ee",
         "short": "0x79f8…98ee",
         "bal": 253256,
-        "days": 203,
-        "rank": 315,
+        "days": 210,
+        "rank": 317,
         "family": "concrete",
         "height": 6.9,
         "fromFamily": "masonry",
         "gained": 227447,
         "agedDays": 28,
-        "climbedRanks": 1590
+        "climbedRanks": 1573
+      },
+      {
+        "a": "0xa3222357a0eccf60c73606170be6c99adecb59b3",
+        "short": "0xa322…59b3",
+        "bal": 36718,
+        "days": 735,
+        "rank": 1112,
+        "family": "concrete",
+        "height": 4.4,
+        "fromFamily": "masonry",
+        "gained": 19858,
+        "agedDays": 28,
+        "climbedRanks": 852
       },
       {
         "a": "0x06ba941a72b0007d5526348c9f1cf444c14d5c15",
         "short": "0x06ba…5c15",
         "bal": 40142,
-        "days": 518,
-        "rank": 1132,
+        "days": 525,
+        "rank": 1144,
         "family": "concrete",
         "height": 4.4,
         "fromFamily": "masonry",
         "gained": 18424,
         "agedDays": 28,
-        "climbedRanks": 680
+        "climbedRanks": 660
       },
       {
         "a": "0x62ce32f0e7a58b7abec78ee365a545d5409a290f",
         "short": "0x62ce…290f",
         "bal": 50000,
-        "days": 168,
-        "rank": 1173,
+        "days": 175,
+        "rank": 1183,
         "family": "concrete",
         "height": 4.3,
         "fromFamily": "masonry",
         "gained": 40000,
         "agedDays": 28,
-        "climbedRanks": 2637
+        "climbedRanks": 2608
+      },
+      {
+        "a": "0x09a795959e98f9034014d72425f68d0588160843",
+        "short": "0x09a7…0843",
+        "bal": 30141,
+        "days": 581,
+        "rank": 1398,
+        "family": "concrete",
+        "height": 4,
+        "fromFamily": "masonry",
+        "gained": 9435,
+        "agedDays": 28,
+        "climbedRanks": 417
       }
     ],
     "topAccumulators": [
       {
-        "a": "0xc04888b7df8ea8fe8f4af84e48e4642c9badc33d",
-        "short": "0xc048…c33d",
-        "bal": 9455216,
-        "days": 119,
-        "rank": 16,
-        "family": "glass",
-        "height": 16.6,
-        "gained": 1264257
-      },
-      {
         "a": "0x90be4e1da4bb2f464576749abac99774148bc9a2",
         "short": "0x90be…c9a2",
         "bal": 5000000,
-        "days": 1148,
+        "days": 1155,
         "rank": 15,
         "family": "glass",
         "height": 16.7,
-        "gained": 1197204
-      },
-      {
-        "a": "0x9c949600035e60ca4265d89f7abd5a30fc65a4b1",
-        "short": "0x9c94…a4b1",
-        "bal": 727385,
-        "days": 532,
-        "rank": 114,
-        "family": "concrete",
-        "height": 9.5,
-        "gained": 496181
+        "gained": 750000
       },
       {
         "a": "0xaa10db8804d076601999c7cd769e02e44a99d5b2",
         "short": "0xaa10…d5b2",
         "bal": 830478,
-        "days": 168,
-        "rank": 125,
+        "days": 175,
+        "rank": 124,
         "family": "concrete",
         "height": 9.2,
         "gained": 410478
       },
       {
-        "a": "0x310d5ee65a6882b9159809e91b9a58ec4a849e41",
-        "short": "0x310d…9e41",
-        "bal": 492796,
-        "days": 231,
-        "rank": 197,
+        "a": "0x9c949600035e60ca4265d89f7abd5a30fc65a4b1",
+        "short": "0x9c94…a4b1",
+        "bal": 727385,
+        "days": 539,
+        "rank": 114,
         "family": "concrete",
-        "height": 8.2,
-        "gained": 336640
+        "height": 9.5,
+        "gained": 392027
+      },
+      {
+        "a": "0x79f8c8c73d508d258ae6af206547c67b91e898ee",
+        "short": "0x79f8…98ee",
+        "bal": 253256,
+        "days": 210,
+        "rank": 317,
+        "family": "concrete",
+        "height": 6.9,
+        "gained": 227447
+      },
+      {
+        "a": "0x53fdb9ee18537e9935edb52ac5cc0728bef94488",
+        "short": "0x53fd…4488",
+        "bal": 409447,
+        "days": 532,
+        "rank": 195,
+        "family": "concrete",
+        "height": 8.3,
+        "gained": 217730
       }
     ],
     "topClimbers": [
@@ -470,18 +457,18 @@
         "a": "0x554d43078a930480fec1eb17307613c93c1b75c4",
         "short": "0x554d…75c4",
         "bal": 19846,
-        "days": 700,
-        "rank": 1776,
+        "days": 707,
+        "rank": 1794,
         "family": "concrete",
-        "height": 3.5,
+        "height": 3.6,
         "gained": 14846
       },
       {
         "a": "0x62ce32f0e7a58b7abec78ee365a545d5409a290f",
         "short": "0x62ce…290f",
         "bal": 50000,
-        "days": 168,
-        "rank": 1173,
+        "days": 175,
+        "rank": 1183,
         "family": "concrete",
         "height": 4.3,
         "gained": 40000
@@ -490,8 +477,8 @@
         "a": "0x37c3ea62defffee32d23ca8be198e3d6ce02433d",
         "short": "0x37c3…433d",
         "bal": 19905,
-        "days": 483,
-        "rank": 1953,
+        "days": 490,
+        "rank": 1971,
         "family": "masonry",
         "height": 3.4,
         "gained": 13803
@@ -500,24 +487,24 @@
         "a": "0x69b0fefbfe9087c3c4b52b0b8bf0efd420e37a1d",
         "short": "0x69b0…7a1d",
         "bal": 23884,
-        "days": 238,
-        "rank": 1951,
+        "days": 245,
+        "rank": 1965,
         "family": "masonry",
         "height": 3.4,
         "gained": 16424
       },
       {
-        "a": "0xd4b9192b787f3a3d30f03eb2f84016d5df846060",
-        "short": "0xd4b9…6060",
-        "bal": 17304,
-        "days": 154,
-        "rank": 2600,
+        "a": "0x63a507f97e4d19ed1053a7a4b52785e8758bcaa9",
+        "short": "0x63a5…caa9",
+        "bal": 18780,
+        "days": 301,
+        "rank": 2259,
         "family": "masonry",
-        "height": 2.8,
-        "gained": 11270
+        "height": 3.1,
+        "gained": 11870
       }
     ],
-    "yearHeldMilestones": 121,
-    "tweet": "🏙 This month in SPX City\n\n202 moved in, 167 moved out — 63 buildings rose a tier as holders grew and aged in.\n\nA rank #67 holder's tower went from concrete mid-rise to glass tower. +2.24M SPX now stands across 4,825 residents.\n\nEvery building is a real wallet — reproducible on-chain."
+    "yearHeldMilestones": 122,
+    "tweet": "🏙 This month in SPX City\n\n202 moved in, 137 moved out — 60 buildings rose a tier as holders grew and aged in.\n\nA rank #317 holder's tower went from brick low-rise to concrete mid-rise. +7.68M SPX now stands across 4,862 residents.\n\nEvery building is a real wallet — reproducible on-chain."
   }
 }
