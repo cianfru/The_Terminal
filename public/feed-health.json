@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-15",
+ "checked": "2026-12-16",
  "ok": 41,
  "warn": 0,
  "fail": 6,
@@ -7,18 +7,18 @@
  "priceGaps": [
   {
    "label": "onchain.json spot",
-   "date": "2026-12-14",
-   "value": 0.238892,
-   "live": 0.238892,
-   "gapPct": 0,
+   "date": "2026-12-16",
+   "value": 0.240503,
+   "live": 0.238878,
+   "gapPct": 0.7,
    "stale": false
   },
   {
    "label": "city-history.json price",
-   "date": "2026-12-14",
-   "value": 0.238892,
-   "live": 0.238892,
-   "gapPct": 0,
+   "date": "2026-12-16",
+   "value": 0.240503,
+   "live": 0.238878,
+   "gapPct": 0.7,
    "stale": false
   }
  ],
@@ -30,7 +30,7 @@
    "status": "fail",
    "age": 0,
    "cadence": 2,
-   "date": "2026-12-15",
+   "date": "2026-12-16",
    "notes": [
     "upnl: stopped arriving",
     "rpnl: stopped arriving"
@@ -43,7 +43,7 @@
    "status": "ok",
    "age": 0,
    "cadence": 2,
-   "date": "2026-12-15",
+   "date": "2026-12-16",
    "notes": []
   },
   {
@@ -53,7 +53,7 @@
    "status": "ok",
    "age": 0,
    "cadence": 2,
-   "date": "2026-12-15",
+   "date": "2026-12-16",
    "notes": []
   },
   {
@@ -63,7 +63,7 @@
    "status": "ok",
    "age": 0,
    "cadence": 2,
-   "date": "2026-12-15",
+   "date": "2026-12-16",
    "notes": []
   },
   {
@@ -73,7 +73,7 @@
    "status": "ok",
    "age": 0,
    "cadence": 2,
-   "date": "2026-12-15",
+   "date": "2026-12-16",
    "notes": []
   },
   {
@@ -81,9 +81,9 @@
    "by": "snapshot.yml (step)",
    "what": "The Brief — the cross-surface synthesizer digest",
    "status": "ok",
-   "age": 1,
+   "age": 0,
    "cadence": 2,
-   "date": "2026-12-14",
+   "date": "2026-12-16",
    "notes": []
   },
   {
@@ -91,9 +91,9 @@
    "by": "snapshot.yml (step)",
    "what": "exchange balances and net flow",
    "status": "ok",
-   "age": 1,
+   "age": 0,
    "cadence": 3,
-   "date": "2026-12-14",
+   "date": "2026-12-16",
    "notes": []
   },
   {
@@ -101,9 +101,9 @@
    "by": "onchain-dune.yml",
    "what": "the whole FIFO on-chain suite",
    "status": "ok",
-   "age": 1,
+   "age": 0,
    "cadence": 9,
-   "date": "2026-12-14",
+   "date": "2026-12-16",
    "notes": []
   },
   {
@@ -111,9 +111,9 @@
    "by": "onchain-dune.yml",
    "what": "the cost-basis histogram",
    "status": "ok",
-   "age": 1,
+   "age": 0,
    "cadence": 9,
-   "date": "2026-12-14",
+   "date": "2026-12-16",
    "notes": []
   },
   {
@@ -121,9 +121,9 @@
    "by": "onchain-dune.yml",
    "what": "weekly cost-basis slices (the URPD terrain 3D)",
    "status": "fail",
-   "age": 1,
+   "age": 0,
    "cadence": 9,
-   "date": "2026-12-14",
+   "date": "2026-12-16",
    "notes": [
     "no rows"
    ]
@@ -133,9 +133,9 @@
    "by": "onchain-dune.yml",
    "what": "the wallets resident in Whale City",
    "status": "ok",
-   "age": 1,
+   "age": 0,
    "cadence": 9,
-   "date": "2026-12-14",
+   "date": "2026-12-16",
    "notes": []
   },
   {
@@ -143,9 +143,9 @@
    "by": "whale-campaigns.yml",
    "what": "whales in an active sell campaign",
    "status": "fail",
-   "age": 1,
+   "age": 0,
    "cadence": 2,
-   "date": "2026-12-14",
+   "date": "2026-12-16",
    "notes": [
     "no rows"
    ]
@@ -155,9 +155,9 @@
    "by": "onchain-dune.yml",
    "what": "SPX-on-Solana ≥5k residents (age/flow)",
    "status": "ok",
-   "age": 1,
+   "age": 0,
    "cadence": 9,
-   "date": "2026-12-14",
+   "date": "2026-12-16",
    "notes": []
   },
   {
@@ -165,9 +165,9 @@
    "by": "onchain-dune.yml",
    "what": "SPX-on-Base ≥5k cohort (ages/exits/survival)",
    "status": "ok",
-   "age": 1,
+   "age": 0,
    "cadence": 9,
-   "date": "2026-12-14",
+   "date": "2026-12-16",
    "notes": []
   },
   {
@@ -175,9 +175,9 @@
    "by": "onchain-dune.yml (Base step)",
    "what": "Base holder count from our own Alchemy replay",
    "status": "ok",
-   "age": 1,
+   "age": 0,
    "cadence": 3,
-   "date": "2026-12-14",
+   "date": "2026-12-16",
    "notes": []
   },
   {
@@ -187,7 +187,7 @@
    "status": "ok",
    "age": 0,
    "cadence": 2,
-   "date": "2026-12-15",
+   "date": "2026-12-16",
    "notes": []
   },
   {
@@ -197,7 +197,7 @@
    "status": "ok",
    "age": 0,
    "cadence": 3,
-   "date": "2026-12-15",
+   "date": "2026-12-16",
    "notes": []
   },
   {
@@ -205,7 +205,7 @@
    "by": "btc-mvrv.yml",
    "what": "Bitcoin's MVRV, for the comparison chart",
    "status": "ok",
-   "age": 14,
+   "age": 15,
    "cadence": 40,
    "date": "2026-12-01",
    "notes": []
@@ -217,7 +217,7 @@
    "status": "ok",
    "age": 0,
    "cadence": 2,
-   "date": "2026-12-15",
+   "date": "2026-12-16",
    "notes": []
   },
   {
@@ -227,7 +227,7 @@
    "status": "ok",
    "age": 0,
    "cadence": 2,
-   "date": "2026-12-15",
+   "date": "2026-12-16",
    "notes": []
   },
   {
@@ -235,9 +235,9 @@
    "by": "aeon.yml",
    "what": "AEON ownership, holder age, concentration",
    "status": "ok",
-   "age": 1,
+   "age": 0,
    "cadence": 3,
-   "date": "2026-12-14",
+   "date": "2026-12-16",
    "notes": []
   },
   {
@@ -245,11 +245,11 @@
    "by": "onchain-dune.yml",
    "what": "what active wallets DO: router, accumulator, drainer",
    "status": "fail",
-   "age": 86,
+   "age": 87,
    "cadence": 3,
    "date": "2026-09-20",
    "notes": [
-    "86d old, cadence allows 3d"
+    "87d old, cadence allows 3d"
    ]
   },
   {
@@ -257,7 +257,7 @@
    "by": "aeon-ledger.yml (dispatch)",
    "what": "AEON Ledger: every AEON owner's SPX record, held vs sold",
    "status": "ok",
-   "age": 2,
+   "age": 3,
    "cadence": 35,
    "date": "2026-12-13",
    "notes": []
@@ -267,7 +267,7 @@
    "by": "aeon-ledger.yml (dispatch)",
    "what": "AEON Ledger: each owner's SPX trades (for the per-owner chart)",
    "status": "ok",
-   "age": 2,
+   "age": 3,
    "cadence": 35,
    "date": "2026-12-13",
    "notes": []
@@ -277,11 +277,11 @@
    "by": "aeon.yml",
    "what": "AEON owner clusters, holding vs selling",
    "status": "fail",
-   "age": 86,
+   "age": 87,
    "cadence": 3,
    "date": "2026-09-20",
    "notes": [
-    "86d old, cadence allows 3d"
+    "87d old, cadence allows 3d"
    ]
   },
   {
@@ -291,7 +291,7 @@
    "status": "ok",
    "age": 0,
    "cadence": 3,
-   "date": "2026-12-15",
+   "date": "2026-12-16",
    "notes": []
   },
   {
@@ -299,9 +299,9 @@
    "by": "aeon.yml",
    "what": "AEON marketplace trades",
    "status": "ok",
-   "age": 1,
+   "age": 0,
    "cadence": 3,
-   "date": "2026-12-14",
+   "date": "2026-12-16",
    "notes": []
   },
   {
@@ -311,7 +311,7 @@
    "status": "ok",
    "age": 0,
    "cadence": 3,
-   "date": "2026-12-15",
+   "date": "2026-12-16",
    "notes": []
   },
   {
@@ -319,9 +319,9 @@
    "by": "onchain-dune.yml",
    "what": "weekly/monthly city changes (new residents, tier upgrades)",
    "status": "ok",
-   "age": 1,
+   "age": 0,
    "cadence": 3,
-   "date": "2026-12-14",
+   "date": "2026-12-16",
    "notes": []
   },
   {
@@ -329,9 +329,9 @@
    "by": "onchain-dune.yml",
    "what": "city time-machine (SPX weekly balances)",
    "status": "ok",
-   "age": 1,
+   "age": 0,
    "cadence": 3,
-   "date": "2026-12-14",
+   "date": "2026-12-16",
    "notes": []
   },
   {
@@ -339,9 +339,9 @@
    "by": "onchain-dune.yml",
    "what": "wallet survival by arrival era",
    "status": "ok",
-   "age": 1,
+   "age": 0,
    "cadence": 3,
-   "date": "2026-12-14",
+   "date": "2026-12-16",
    "notes": []
   },
   {
@@ -349,9 +349,9 @@
    "by": "onchain-dune.yml (step)",
    "what": "'Whales Then vs Now' mosaic panels at the NRPL-picked cycle moments",
    "status": "ok",
-   "age": 1,
+   "age": 0,
    "cadence": 3,
-   "date": "2026-12-14",
+   "date": "2026-12-16",
    "notes": []
   },
   {
@@ -359,9 +359,9 @@
    "by": "onchain-dune.yml (step)",
    "what": "lifetime ROI by whale size band (% in profit + typical multiple)",
    "status": "ok",
-   "age": 1,
+   "age": 0,
    "cadence": 3,
-   "date": "2026-12-14",
+   "date": "2026-12-16",
    "notes": []
   },
   {
@@ -369,9 +369,9 @@
    "by": "onchain-dune.yml (step)",
    "what": "when each ≥100k whale bought (entry date × price) + in-profit + 30d flow, for the bubble card/chart",
    "status": "ok",
-   "age": 1,
+   "age": 0,
    "cadence": 3,
-   "date": "2026-12-14",
+   "date": "2026-12-16",
    "notes": []
   },
   {
@@ -379,9 +379,9 @@
    "by": "onchain-dune.yml (step)",
    "what": "per-wallet buy/sell lots for every ≥100k whale (members-only; public copy has wallets[] stripped)",
    "status": "ok",
-   "age": 1,
+   "age": 0,
    "cadence": 3,
-   "date": "2026-12-14",
+   "date": "2026-12-16",
    "notes": []
   },
   {
@@ -389,9 +389,9 @@
    "by": "onchain-dune.yml",
    "what": "per-week whale counts by size cohort",
    "status": "ok",
-   "age": 1,
+   "age": 0,
    "cadence": 3,
-   "date": "2026-12-14",
+   "date": "2026-12-16",
    "notes": []
   },
   {
@@ -399,9 +399,9 @@
    "by": "onchain-dune.yml",
    "what": "city citizens + TVL by size cohort over time",
    "status": "ok",
-   "age": 1,
+   "age": 0,
    "cadence": 3,
-   "date": "2026-12-14",
+   "date": "2026-12-16",
    "notes": []
   },
   {
@@ -409,9 +409,9 @@
    "by": "onchain-dune.yml",
    "what": "daily departures split by profit/loss",
    "status": "ok",
-   "age": 1,
+   "age": 0,
    "cadence": 3,
-   "date": "2026-12-14",
+   "date": "2026-12-16",
    "notes": []
   },
   {
@@ -419,9 +419,9 @@
    "by": "onchain-dune.yml",
    "what": "live smart-money cohort holdings + net-flow",
    "status": "ok",
-   "age": 1,
+   "age": 0,
    "cadence": 3,
-   "date": "2026-12-14",
+   "date": "2026-12-16",
    "notes": []
   },
   {
@@ -429,9 +429,9 @@
    "by": "onchain-dune.yml",
    "what": "detected wallet splits/consolidations (self-relocations)",
    "status": "ok",
-   "age": 1,
+   "age": 0,
    "cadence": 3,
-   "date": "2026-12-14",
+   "date": "2026-12-16",
    "notes": []
   },
   {
@@ -439,9 +439,9 @@
    "by": "onchain-dune.yml",
    "what": "CEX flow Sankey — who supplies/withdraws from exchanges + exchange candidates",
    "status": "ok",
-   "age": 1,
+   "age": 0,
    "cadence": 3,
-   "date": "2026-12-14",
+   "date": "2026-12-16",
    "notes": []
   },
   {
@@ -449,9 +449,9 @@
    "by": "aeon.yml",
    "what": "AEON per-wallet realized P&L",
    "status": "ok",
-   "age": 1,
+   "age": 0,
    "cadence": 3,
-   "date": "2026-12-14",
+   "date": "2026-12-16",
    "notes": []
   },
   {
@@ -461,7 +461,7 @@
    "status": "ok",
    "age": 0,
    "cadence": 3,
-   "date": "2026-12-15",
+   "date": "2026-12-16",
    "notes": []
   },
   {
@@ -469,7 +469,7 @@
    "by": "aeon.yml (once)",
    "what": "AEON trait rarity (static once built)",
    "status": "ok",
-   "age": 144,
+   "age": 145,
    "cadence": 400,
    "date": "2026-07-24",
    "notes": []
@@ -479,9 +479,9 @@
    "by": "aeon.yml",
    "what": "AEON sales heartbeat (newest sales DATA date — decoded from the chain; Dune optional)",
    "status": "ok",
-   "age": 1,
+   "age": 0,
    "cadence": 3,
-   "date": "2026-12-14",
+   "date": "2026-12-16",
    "notes": []
   },
   {
@@ -491,7 +491,7 @@
    "status": "ok",
    "age": 0,
    "cadence": 9,
-   "date": "2026-12-15",
+   "date": "2026-12-16",
    "notes": []
   },
   {
@@ -499,11 +499,11 @@
    "by": "onchain-dune.yml (step)",
    "what": "whale-cohort move candidates",
    "status": "fail",
-   "age": 142,
+   "age": 143,
    "cadence": 9,
    "date": "2026-07-26",
    "notes": [
-    "142d old, cadence allows 9d",
+    "143d old, cadence allows 9d",
     "signals: empty (allowed, but worth knowing)"
    ]
   }
